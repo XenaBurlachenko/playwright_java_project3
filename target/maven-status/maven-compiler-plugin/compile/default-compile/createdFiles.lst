@@ -1,0 +1,4 @@
+config\SpringConfig.class
+config\PlaywrightConfig.class
+locators\Locators.class
+pageobject\PageObject.class
